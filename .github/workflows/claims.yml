@@ -1,0 +1,23 @@
+name: Claims migration checks
+on:
+  pull_request:
+    paths:
+      - 'studies/healthcare/**'
+      - '.github/workflows/claims.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'studies/healthcare/**'
+      - '.github/workflows/claims.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node --version
+      - run: node studies/healthcare/migration.cjs
