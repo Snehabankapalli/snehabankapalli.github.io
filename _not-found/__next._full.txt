@@ -13,4 +13,4 @@ c:I[47276,["/_next/static/chunks/0-4zpttn2a9wb.js"],"default",1]
 9:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 d:I[85743,["/_next/static/chunks/0-4zpttn2a9wb.js"],"IconMark"]
 6:null
-b:[["$","title","0",{"children":"Sneha Bankapalli | Senior Data Engineer"}],["$","meta","1",{"name":"description","content":"Senior Data Engineer building reliable, large-scale data platforms across fintech, healthcare, telecom, and banking."}],["$","link","2",{"rel":"shortcut icon","href":"/favicon.svg"}],["$","link","3",{"rel":"icon","href":"/favicon.svg"}],["$","$Ld","4",{}]]
+b:[["$","title","0",{"children":"Senior Data Engineer | Portfolio"}],["$","meta","1",{"name":"description","content":"Senior Data Engineer building reliable, large-scale data platforms across fintech, healthcare, telecom, and banking."}],["$","link","2",{"rel":"shortcut icon","href":"/favicon.svg"}],["$","link","3",{"rel":"icon","href":"/favicon.svg"}],["$","$Ld","4",{}]]

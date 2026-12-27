@@ -12,7 +12,7 @@ studies, _ = json.JSONDecoder().raw_decode(source.split("const studies = ")[1])
 def brief(s):
     page = Canvas(str(root / (s["id"] + ".pdf")), pagesize=(612, 842), invariant=True)
     page.setTitle(s["title"])
-    page.setAuthor("Sneha Bankapalli")
+    page.setAuthor("Independent Research")
     page.setCreator("Engineering Case Studies")
     page.setSubject("Independent research with synthetic data")
     ink, copper = "#211f1c", "#875122"
@@ -51,7 +51,7 @@ def brief(s):
     assert y > 60, (s["id"], y)
     page.setStrokeColor("#d6c9bc")
     page.line(44, 70, 568, 70)
-    write(50, "Sneha Bankapalli    /    Engineering Case Studies", "Helvetica-Bold", 10)
+    write(50, "Independent Research    /    Engineering Case Studies", "Helvetica-Bold", 10)
     write(32, "python3 experiments.py Experiments.test_" + s["id"], "Courier", 10, copper)
     page.save()
 

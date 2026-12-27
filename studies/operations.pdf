@@ -1,86 +1,82 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 612 842 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 4032 >>
+stream
+0.13 0.12 0.11 rg 0 742 612 100 re f
+BT /F2 10 Tf 0.93 0.74 0.52 rg 42 809 Td (OPERATIONAL DATA AND MACHINE LEARNING    /    INDEPENDENT RESEARCH) Tj ET
+BT /F2 19 Tf 1 1 1 rg 42 772 Td (AI-Ready Operational Data Platform) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 715 Td (I wanted to predict equipment downtime using maintenance history. A technician can enter a) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 701 Td (repair hours after it happened, so rebuilding yesterday's features today may reveal) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 687 Td (information the operator never had.) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 42 662 Td (PROPOSED ARCHITECTURE   /   UNBUILT) Tj ET
+0.97 0.94 0.90 rg 42 618 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 49 628 Td (Streams + files) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 167 628 Td (>) Tj ET
+0.97 0.94 0.90 rg 178 618 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 185 628 Td (Spark ETL) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 303 628 Td (>) Tj ET
+0.97 0.94 0.90 rg 314 618 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 321 628 Td (Iceberg tables) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 439 628 Td (>) Tj ET
+0.97 0.94 0.90 rg 450 618 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 457 628 Td (Metrics + features) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 593 Td (Question and hypothesis) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 576 Td (Can a timestamp filter leak future knowledge? I expected a second cutoff on when each record) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 562 Td (became available to exclude backdated entries.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 537 Td (Design alternatives) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 520 Td (A latest-state join is fast but rewrites history. I would combine streaming signals and batch) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 506 Td (repair logs in versioned object storage. A dbt semantic layer would define downtime) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 492 Td (consistently, while training snapshots would record both timestamps and the feature version.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 467 Td (Python prototype) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 450 Td (I built a Python feature counter with four synthetic repair records. At minute 10, I compared) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 436 Td (filtering on repair time alone with requiring both timestamps before prediction. One repair) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 422 Td (at minute 6 arrived at minute 12.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 397 Td (Observed on synthetic data) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 380 Td (Event time alone counted 3 repairs. Only 2 were available. I also checked that a record) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 366 Td (arriving exactly at prediction time was excluded. This establishes the cutoff behavior for) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 352 Td (this fixture, without measuring prediction quality.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 327 Td (Scale and recovery) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 310 Td (I would partition streams by asset and compact small files to keep scans efficient. Automated) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 296 Td (checks on schema, unique IDs and freshness would quarantine bad batches. On failure, I would) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 282 Td (replay raw events and serve the last verified snapshot.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 257 Td (What I would test next) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 240 Td (First I would test corrected timestamps and delayed batches. Then I would compare offline) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 226 Td (features with logged online values and measure freshness and scan cost at different) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 212 Td (compaction intervals.) Tj ET
+BT /F2 10 Tf 0.13 0.12 0.11 rg 42 48 Td (Independent Research    /    Engineering Case Studies) Tj ET
+BT /F1 10 Tf 0.53 0.29 0.11 rg 42 30 Td (python3 experiments.py Experiments.test_operations) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
-endobj
-8 0 obj
-<<
-/Author (Sneha Bankapalli) /CreationDate (D:20000101000000+00'00') /Creator (Engineering Case Studies) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Independent research with synthetic data) /Title (AI-Ready Operational Data Platform) /Trapped /False
->>
-endobj
-9 0 obj
-<<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
->>
-endobj
-10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1970
->>
-stream
-Gatm<gN"3&&:N/3oNMqu`p<jE?BW/<G,UQiO`9D:2=/W*=F9YbX:TlRdkf1d&0/a1.SJ?u1O\EXl-hfhW/E=TIZJQE[rZlec6LZ5GtMDq$#+iYj7u]qo7nK\ihtDo&+Qtf*-=QJQWF?V7Y+?`I-c,aW[4LFY3\W&d'XhggMMZGs.N3;j8Gq*$[^N^\%r-L"VZVIi.X2i4M)\"N96>WFEC$^U\T^8dp)Z&](ohk*RihhoIuh0hpWO59Q.uG@sjckl!aLG%rVCAL$#"@ref`>1]dCfNP@UjcAA`gfMU/-Yt(#0%oOYlRT6X/7[8\KkZ/NdpR*^L=m*g;YaoFQ)g)#X-LN9sf0u7W=qjFQA4ik:RAec"r7n5#Q\D-/>SflkOrCH[-07JPh*Mg\Um9B*X>_.<Ocf16:pCW:`V>@FZ6k.H<'o-B.[sUk$2jioJ*:)V,3;89cq79&/7`cq]#5AB7V)nHhFNVb'!_7(;_!K8C8h4P%fgBt2kMDk;?[_Ffd!hd<*CotRL4EP/0a<uZZrL=?HZd87K"nALJC8c*;973MuEW`G!C<nh\++?1*>Dt5<b%"P)n)$+"):(K7KL92?`V5@1JBi@-D^W48OBdF@a5Kf3ciOMem(3G<:Emr;jjX_s;pro`L!@dF;(TRXV)4Ab&Mi]RI4lnCtE=pS-W#Z"$?Q$A1M89%6X]kO.5)#@7B0UCOq01EM3u-OQS2jc`e!AA'65(2"KqKC<21$nokMfH5;5??_J/K/BunX^'S+412RskPjW'l+4b3ZU&#@\V_T)eYXfn[T]5Tq@TpsTa!L+%EqBTqjB>dYIFqlF>>;:-uJa4oMh(@9I<F.4&&8[<&/'('Vo;F!aj`M1//'gf..0*'CcFZa(:gg6H149B76p!H-YTEL!!L+Cq0$^cC./L6GuZVi(3@_>"O-O;Er#TR[st:$XT0-J.Gr$,+hXEqElh2:,X=`])omR6*cXFWDj$MGdbtR(6&?%lWW8$I0W%K.[pk5QMEi^P-jm22LPc\12XG(&B;"mRn?^629c%^h'd+E"4Pj5(RQcjT9)b+OCBZLD']Sf.W_s]'a+%3;K+T.R50_,o0_f:82NMoD6B"H`S%<>$N]c[K!$%AF<N-I.ZJ=)hoZ*`hb2@fO;h5)C=E="W"?heO`J2k.nI1M92h9R,ql6LYSX]g"a=j:dV5In%i1LkSIa9Y"JhCo88ej*S<M;Hf28?+,=@PY!u6+;CWHV[5oW'E?0/@Yb4?MWd68C>];nZ&a<1[']B1igmW"bTKu=NG\)S$4JS&$7mNZnJqBY>EAX)PRSHn0c/JugKCeD>-N3e5(2'W.NHTpC;if_Cm#&\)o5P&i=5c@=j6:"8-B#_+cq6ZGqEbB]'l_s!0ig#IpGj8N?@n/sl'UDM>LjTdhM@I4i,rCE_s4Cu+!EolEp!oj*F-mAU?5K$X/"RSTA$(YBj@VNbb_F1sT!Lqd(Y7fX'hAY7b,*HZrO"BkH@o]ET,WnAZajb@K>=&O0buGb2@HAj-F(*pI_FV3;II0F`Fb>tPAWn2"`g?F1_tZp8+tG;A=8o9\Z7kb=cp]u!6h>imKF.0C)Ni1[`@(Vl`X<+cumT2j4.C>;cBX@NMO[uo>q]AaJt>JCT/GhAf!,1PI?H;=p^qhW6AjqZErF<j6M;!P@PE#^R=j!k@>R[(73QH`bc-sX&S%+>B@PmY5Q'rrEieK>MS"2EJ\rqQcuo\\q]\a'mgW%oiSibkGUruP$@#KbB'8.%U(hR1nhW=cH#@M`YEWflG3'bFS2L'0Y@$]A=*gC:fiGC+S.KAI+sTQTES2L8lKt/@CEIPg%'9n`]d`<<1Q</oKCFKd9tl;4lV=Sn+Go']t8qd?-9.%],gm5dGljQ8%6ETSr;CW*XgU0]bSMMW),)RpVV!U`&V*F]+J5pUM1?`3gGEVI7%jWUTuI2YQJaEph$]keV;'K^N.d&0":lPE!V#trW*47dr5~>endstream
+<< /Title (AI-Ready Operational Data Platform) /Author (Independent Research) >>
 endobj
 xref
-0 11
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000339 00000 n 
-0000000451 00000 n 
-0000000556 00000 n 
-0000000750 00000 n 
-0000000818 00000 n 
-0000001156 00000 n 
-0000001215 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000004479 00000 n 
 trailer
-<<
-/ID 
-[<1840a5154b59e61d4746c6773ff36f2a><1840a5154b59e61d4746c6773ff36f2a>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
->>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-3277
+4575
 %%EOF

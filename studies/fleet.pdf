@@ -1,86 +1,80 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 612 842 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 3720 >>
+stream
+0.13 0.12 0.11 rg 0 742 612 100 re f
+BT /F2 10 Tf 0.93 0.74 0.52 rg 42 809 Td (FLEET AI EVALUATION    /    INDEPENDENT RESEARCH) Tj ET
+BT /F2 19 Tf 1 1 1 rg 42 772 Td (Fleet Telemetry and AI Evaluation Platform) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 715 Td (A model can appear to miss fewer pedestrians simply because a difficult scene never made it) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 701 Td (into the evaluation. I wanted to isolate that effect before comparing models.) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 42 676 Td (PROPOSED ARCHITECTURE   /   UNBUILT) Tj ET
+0.97 0.94 0.90 rg 42 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 49 642 Td (Redacted events) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 167 642 Td (>) Tj ET
+0.97 0.94 0.90 rg 178 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 185 642 Td (Scene manifest) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 303 642 Td (>) Tj ET
+0.97 0.94 0.90 rg 314 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 321 642 Td (Paired replay) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 439 642 Td (>) Tj ET
+0.97 0.94 0.90 rg 450 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 457 642 Td (Coverage report) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 607 Td (Question and hypothesis) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 590 Td (Would an apparent improvement survive a comparison on identical scenes? I expected the) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 576 Td (difference to disappear if the candidate skipped a scene the baseline missed.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 551 Td (Design alternatives) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 534 Td (Independent dashboards can publish as soon as each run ends. I would instead pin scene IDs,) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 520 Td (labels and evaluator versions in a shared manifest and block release decisions when coverage) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 506 Td (differs.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 481 Td (Python prototype) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 464 Td (I used hand-written hit and miss labels for day, rain and night scenes. I omitted night from) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 450 Td (the candidate, counted misses separately and repeated the count on shared IDs. No model) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 436 Td (inference was involved.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 411 Td (Observed on synthetic data) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 394 Td (The baseline missed 2 of 3 scenes and the candidate missed 1 of 2. Both missed 1 of the 2) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 380 Td (shared scenes. Pairing exposed the coverage gap but tells me nothing about candidate) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 366 Td (performance at night.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 341 Td (Scale and recovery) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 324 Td (I would balance replay shards by clip duration, track queue time and retry missing shards by) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 310 Td (manifest and model version. Duplicate scene IDs and stale labels would stop the comparison.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 285 Td (What I would test next) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 268 Td (I would add a stratified synthetic manifest and inject missing clips by weather. Then I would) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 254 Td (compare random and trigger-based samples on a licensed public dataset and report uncertainty) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 240 Td (by scenario.) Tj ET
+BT /F2 10 Tf 0.13 0.12 0.11 rg 42 48 Td (Independent Research    /    Engineering Case Studies) Tj ET
+BT /F1 10 Tf 0.53 0.29 0.11 rg 42 30 Td (python3 experiments.py Experiments.test_fleet) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
-endobj
-8 0 obj
-<<
-/Author (Sneha Bankapalli) /CreationDate (D:20000101000000+00'00') /Creator (Engineering Case Studies) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Independent research with synthetic data) /Title (Fleet Telemetry and AI Evaluation Platform) /Trapped /False
->>
-endobj
-9 0 obj
-<<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
->>
-endobj
-10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1761
->>
-stream
-Gatm;gN)%,&:O:SlslN))"Af4H>1D9V:COFG&=g9lp0W06;2t^!6W^HG8DN9fnrrlQK?MJ,_3ioB?r2X(t$NNmo]g5T#.DO555/S"o+2r6$`^@oYg?RBgc%ediVA_oJr?eUBpM_7+'@@$t)E2I=DA<U%iTd-DCkm2c28&1Ca-j]QhZlJN&V/1_EMN"8k?M."[*W<q+T$X4]%XZT68/4M,o!9BS7cn-S7/Qa>Ea]j7OT2nP]Qh-KsX1SeA$rP5JD[6k5Tg;0usg(h<p<f5p/[o/&r+iP'E[!Dg@j_in^-sL+kXl-W%[]"?AH6o$2GIn9si4n5s[JHh+r=#\e`tC/$5VroW%CV!`)?U.,TnWbm1fd8C$lE,)jTZKfM:NdTaCS5iX=Z#k$l+B22%?NQNZ]oE78qkS^5RCdLrhJm6/Zpi*mES7.#U*@+\b[88")eI^nSWgdc(B56<70Icr)I-pl5"dS:(^&HY>`1SjY;!dn+!ZR`Qgp;;L*bgtpi4/qI/sVmD<RiGM+/GdoqeQsZ[O$[Pa?O9"+:/0WBXBdZfM0piMP;[<Vjr]<iUTrEruj<]6H4!@@.0*mar9YrF-43U.5L_9F)Rd[$=:ZCbl?eu^4+&@q;HSC>iBp*:"\Tb?YKTZM<m/*K3UYu0-*r<p34cCR<%`co*h[6=hFcB*E2?u&[rW)4\FDTI%QlI;r7e*4M1_i[EfP>?u*GjVfhjcg(/uAS]M,-#_[^4M]WQ>C(1rlu-1$&BgoqcQL*'4*4RSj.,VDN.pipWbpCUn&`l7KnM;"QD^\goR6G1L5R-0N*_%D#6-@%FbM9p_"Be-@RA*;_@E>ajM5A`8B-U#n+CpG.emmSJSM8b1\k0N^r54uk4WHg^PJ$E1>BO=gk/-)"4?e;E%(NQ6`;keo;Z3B!fQ:<8,l/S^u#isJE-/kThY+K0D3X9A\SZ5)S(!KAeYm2^OO)2f\o7]IN+q5$**;CooD=[RrNTL@\:+ghO&[NX`MRZoO6$-pu8@[nJUAXtuIpe)kN+NI0!".iPl81&b*F9:*u/FVOE8p]sYfG+ER1:=OG1jD]'U0a"(TH[+P7m$_FUntK+\WuLmE!<sGQg-"3[lFUDA='Jl/m!HmG9#-JNukG?\uo@3r:D*nd5Z<SA9I3q\s#4T!@\[r@+hqLA4%c"]Q9-SLA&iR&3RJ*q`[HK+Xs#d1VBm6oo\hn$9S0'('ZWjmUFitMN.OcOL!lED"[X!pK[e$W!`lX+rjK6SY^h[kJmW7cH0U(>iV`7!QUeW_c2UbgTnhI'q&KI[[ctMYnRWu=pm_=.Aro#O4NBi`M06Qc_34p\RcN"'K'f(3CdX0N2++>&1.$"Ea`jGa\LLSGOVSc.,C3#U@4a$Y?Pfc.qJg.X'HNg$<@OTR(ljAamWdu"N^O)'?#\iO59K+KCjgokT]9>T_CDV0&*8!.`Q%3YYDTmYma9tiEbfiekOKQ:^E-*Lu2Y6KtI!Y0['>kphd4VGS_mD</3n1m]*=!oF&cEhko]Ihj<UY+!CgmQnq7J'=lEr[0J,sJ77"=VSf<u+R+n_R\hE%FQoddEf'W;-Se+6kdX$;bEWTo,uf9B'ueHg%,/PtW""BFPbft"Yha7t9IS:fmul`XiAC&'EK$),#flQT`W>b.GJA8JNHbR@N9L=0?V7icP5=Glo]@(LiI%hJ-/`%,8(!-uP]R2"W?iDs3iBLG.XH$f>jceQd17>:_QK#;>bqj7Dl+hiFN/)S0\cEF)Z-SnA+\(3E:OMbS7oh~>endstream
+<< /Title (Fleet Telemetry and AI Evaluation Platform) /Author (Independent Research) >>
 endobj
 xref
-0 11
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000339 00000 n 
-0000000451 00000 n 
-0000000556 00000 n 
-0000000750 00000 n 
-0000000818 00000 n 
-0000001164 00000 n 
-0000001223 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000004167 00000 n 
 trailer
-<<
-/ID 
-[<321ffd4e2e26689637ff913ecbd4fe00><321ffd4e2e26689637ff913ecbd4fe00>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
->>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-3076
+4271
 %%EOF

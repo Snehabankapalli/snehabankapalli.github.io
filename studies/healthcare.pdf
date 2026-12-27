@@ -1,86 +1,82 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
->>
+<< /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
->>
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<<
-/BaseFont /Courier-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
->>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
 endobj
 4 0 obj
-<<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
->>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<<
-/Contents 10 0 R /MediaBox [ 0 0 612 842 ] /Parent 9 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
->>
+<< /Length 3933 >>
+stream
+0.13 0.12 0.11 rg 0 742 612 100 re f
+BT /F2 10 Tf 0.93 0.74 0.52 rg 42 809 Td (HEALTHCARE DATA MIGRATION    /    INDEPENDENT RESEARCH) Tj ET
+BT /F2 19 Tf 1 1 1 rg 42 772 Td (Healthcare Data Warehouse Modernization) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 715 Td (I wanted to see how a claims warehouse migration could pass a financial check while assigning) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 701 Td (the wrong amounts to individual claims.) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 42 676 Td (PROPOSED ARCHITECTURE   /   UNBUILT) Tj ET
+0.97 0.94 0.90 rg 42 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 49 642 Td (Source snapshot) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 167 642 Td (>) Tj ET
+0.97 0.94 0.90 rg 178 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 185 642 Td (Encrypted staging) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 303 642 Td (>) Tj ET
+0.97 0.94 0.90 rg 314 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 321 642 Td (Incremental ETL) Tj ET
+BT /F2 10 Tf 0.53 0.29 0.11 rg 439 642 Td (>) Tj ET
+0.97 0.94 0.90 rg 450 632 120 28 re f
+BT /F2 9 Tf 0.13 0.12 0.11 rg 457 642 Td (Reporting views) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 607 Td (Question and hypothesis) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 590 Td (Are row counts and payment totals enough for cutover? I expected a key-level comparison to) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 576 Td (catch a swap that preserves both totals.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 551 Td (Design alternatives) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 534 Td (A single bulk reload simplifies reconciliation but extends downtime. I would pair a snapshot) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 520 Td (with ordered changes, including deletes, and commit each batch with its checkpoint. I would) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 506 Td (mask patient identifiers, audit access and test report permissions before redirecting) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 492 Td (readers.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 467 Td (Python prototype) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 450 Td (I swapped 100 and 200 cents between two of three synthetic claims. I compared totals and) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 436 Td (individual keys, applied the corrections twice and separately tested a missing key paired) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 422 Td (with an unexpected one.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 397 Td (Observed on synthetic data) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 380 Td (Both copies held 3 claims totaling 350 cents. Two keys differed. After correction and replay,) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 366 Td (zero keys differed. This checks a reconciliation rule on in-memory records. A lossless) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 352 Td (migration still needs a cutover rehearsal.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 327 Td (Scale and recovery) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 310 Td (I would compare partitions in parallel at a common cutoff. For a zero-data-loss cutover,) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 296 Td (queue writes durably, drain changes and require exact parity. Keep the source authoritative) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 282 Td (through rollback and revert readers on any mismatch.) Tj ET
+BT /F2 12 Tf 0.53 0.29 0.11 rg 42 257 Td (What I would test next) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 240 Td (I would inventory dependent reports and time their refreshes. Then I would interrupt a staged) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 226 Td (migration during a reversal, recover from the checkpoint and verify every queued write before) Tj ET
+BT /F1 10.5 Tf 0.13 0.12 0.11 rg 42 212 Td (switching readers.) Tj ET
+BT /F2 10 Tf 0.13 0.12 0.11 rg 42 48 Td (Independent Research    /    Engineering Case Studies) Tj ET
+BT /F1 10 Tf 0.53 0.29 0.11 rg 42 30 Td (python3 experiments.py Experiments.test_healthcare) Tj ET
+endstream
 endobj
 7 0 obj
-<<
-/PageMode /UseNone /Pages 9 0 R /Type /Catalog
->>
-endobj
-8 0 obj
-<<
-/Author (Sneha Bankapalli) /CreationDate (D:20000101000000+00'00') /Creator (Engineering Case Studies) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Independent research with synthetic data) /Title (Healthcare Data Warehouse Modernization) /Trapped /False
->>
-endobj
-9 0 obj
-<<
-/Count 1 /Kids [ 6 0 R ] /Type /Pages
->>
-endobj
-10 0 obj
-<<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1916
->>
-stream
-Gatm<?$"aY&:Dg-\ApL;1ZF0XnYI8Z<YA+IgU3Hk@g=2$&N'm!+D@&9oj**4XB8Jk-AlG(>EnOkGC-sBpb]jKmp<>XkTZi^Dgh0Y8lt(D?:=$8c-oac+!_HT`RQ&+&mRrKF;0jD^QSA,*!S79D;QFtk-TI5ap#X$,8Vc\L.O`/O1]^Rj,l9\`X$+mi!]Ma-AlJO^KAlZn)q%Co_mn<ISNtNF@I>fn*XiQiqA,`d,O2&IQ,<j9hP0OL\^<9o)6n!r^l?iS')r\.<#QEm6P\Lr#FdUj%5l(ZdKO*_]c1M@Isl@'rl+1I8DrU;LE(G./>V-@f#McTbmWN`Eo>]or/b7@FFY8N1u&J.b'1iAL/!iK3MP"PuqgWJMPcA3Rt3Fn@=gG9P/mAPSH<-UeN")::M\&;TL_`K%!1>\c*6<*f`f)3#o"tXYc#k+_33s7,HXr%YsfLi.i<o&'#1YGS7tTG2MhB@o"FMQgX;@p?qW_IRU\nMfaE9IRLO"d)VW6O,N=G0;4^T+H!QOd1c`nPFdCb@PC(e&dl)fr-A`%3>.*qj@omOHOqP<01u-s9u7t7K5,PKWKF9"$>'4MN;b*ZIGpN2L$m"'M6Zs"e;L)0#A#MDh:7fqNF?UBN!/)fq#BPFs4!;E_q7VF*KgTAo860C(=(Cp,Q&"cU[V-&lG?%G"CSG&pUjP\f_Kk,I+'(8e"P-;oDFRDEW*T4NKXGkF"4b)@F?*7OQo=MC-3NK<&7KE6^=r`+Deo`Fga.=$acfT/lfM9BVdOsX\hl!s%3[YJ(Hfhlso\/]CV1ME<qH%C8OE%jA;;(RB44&B#Eo/$8milLVjhM:p##\ob27WM'EN2%eT!U.L^69l)qN2;1^O<!$JtrH.(s^4]c7FJ1(urAQq?MN2:!N=&IME=:#sGo1VI/9@9g?Z8F&3iA,="<uYjA`B=o^1Ur%`[[_tRd70cu9#JMjI_<B3AW%faQsB7F%/QT]D/SU-o9('iQ>JZd<s`DMB\Cfkc@m(mKJT6($#-!9<31?J+<rF77#k>q+PiP.#;YT#T-:`gQ=[_nklqCtKs3p52:n+D^F9HrE)7&*jLIODgq[XLE8&br,)Z7!h0#S[$Yle/]<::oUdHu!LNUDX6B.u7;%7mI!8!1aa]ieli>dKV;5@7^G)^pDkp/aULhuD-BL"dmDPqIFBuB;*3i;Et?&55Zmm7Hjg)*p818S9-D:-Tt^^tA(L*I'^]^/mYgn_R=TF]-&fSDI,9:2MUmM%rYIbG;-IJ%KE:)n)%]u&i4kt]s5JYs;bJML6[0eG@5+)^g2=*Il'E',u'UD."?Q)@lg<d#TKR]W57Hc:,-"j]imS^D)Qq_&rV<&j8HaQJ(f+bjF4bM`incn/3$=!>m??7F^@&*P"cAlPe-.IFc20:MBsZ6[P;DM&D8IN2&:)\Wufc?-tHP;YCZqP-5bXQ2a:15i%lARiV#g$[or_M1&POl>Fcqh;D,Z*K%L_2am]7D"h[4KF`;Dj;&FgUhN"]5q3.D=,X4YElY@+W':;RI$^<HNVDpc'BZCODBTXK00["s/X+T_$O4U/0J@^O+--%G2q<K9.OeO=1IA9bK>N[Bs#NuamcCY#6M%Q>HNT7nqX)'<@(/_c45,2%H+$6%c[K?T<-:U45c>F\m\@ek$U=MU<Q"g@79KJjLg5R>/TX]B!<A%XK="c<V$q@&?K&Yef_rX+Y_$LXXtdaZ4.,o%FWYh##VaE[+,N7G6=U][UhD"[&SEUhDqZiKR71YOo9[ZZRYEX[IqHBWga_n*7:718`4)ANi1>K*92q@*KTIa?2mG1O/Sd-T%*7&8IrGi^3Jf;k#J=Gb6Q,s7Me`^Z5Nfjn?b-@GV%h/*WM;]1&&N"q[XLFke!HG_d8UCBAK998[YLe,1dj[p\qO!qkMgB8&-/KHM%g2PcD.~>endstream
+<< /Title (Healthcare Data Warehouse Modernization) /Author (Independent Research) >>
 endobj
 xref
-0 11
+0 8
 0000000000 65535 f 
-0000000061 00000 n 
-0000000122 00000 n 
-0000000229 00000 n 
-0000000339 00000 n 
-0000000451 00000 n 
-0000000556 00000 n 
-0000000750 00000 n 
-0000000818 00000 n 
-0000001161 00000 n 
-0000001220 00000 n 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+0000004380 00000 n 
 trailer
-<<
-/ID 
-[<5b31fbb8f48af0512e1c4c8ce8805fcc><5b31fbb8f48af0512e1c4c8ce8805fcc>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 8 0 R
-/Root 7 0 R
-/Size 11
->>
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
 startxref
-3228
+4481
 %%EOF
