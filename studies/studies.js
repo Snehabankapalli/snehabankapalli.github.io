@@ -89,13 +89,34 @@ function renderStudy(study) {
   </details>`;
 }
 
+function organizeProjects() {
+  const work = document.querySelector("#work");
+  const list = work.querySelector(".project-list");
+  const analytics = list.querySelector('a[href$="/fintech-data-platform"]');
+  if (analytics) {
+    const extra = document.createElement("details");
+    extra.className = "additional-projects";
+    extra.innerHTML = "<summary>Additional Projects <span>Fintech Analytics Platform</span></summary>";
+    extra.append(analytics);
+    list.after(extra);
+    work.querySelectorAll(".project-index").forEach((number, index) => {
+      number.textContent = String(index + 1).padStart(2, "0");
+    });
+    work.querySelector(".section-label").textContent = "02 / FEATURED PROJECTS · IMPLEMENTED";
+  }
+  document.querySelector('.nav-links a[href="#work"]').insertAdjacentHTML(
+    "afterend", '<a href="#case-studies" class="lab-link">Research Lab</a>'
+  );
+}
+
 // Wait for the Next.js route announcer to mount before changing the hydrated tree.
 function mountStudies() {
+  organizeProjects();
   document.querySelector("#work").insertAdjacentHTML("afterend", `
     <section class="section" id="case-studies">
       <div class="section-label">02B / INDEPENDENT RESEARCH</div>
       <div class="section-heading">
-        <h2>Engineering Case Studies</h2>
+        <h2>Engineering Research Lab</h2>
         <p>I explore how real-world data systems fail. Each study pairs a proposed architecture with a small Python prototype. I tested the logic on synthetic data. The full platforms remain unbuilt.</p>
       </div>
       ${studies.map(renderStudy).join("")}
