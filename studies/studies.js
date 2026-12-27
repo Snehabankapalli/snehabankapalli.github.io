@@ -83,10 +83,41 @@ function renderStudy(study) {
     <ol aria-label="Proposed data flow">${study.flow.map(node => `<li>${node}</li>`).join("")}</ol>
     <dl>${Object.entries(headings).map(([key, heading]) =>
       `<div><dt>${heading}</dt><dd>${study[key]}</dd></div>`).join("")}</dl>
+    ${study.id === "healthcare" ? `<p>In a second experiment, I simulated an interrupted batch of claims and checked the recovery against a synthetic source of 100,000 records.</p>
+    <a href="https://github.com/Snehabankapalli/snehabankapalli.github.io/tree/main/studies/healthcare">View the recovery tests and in-memory timings ↗</a><br>` : ""}
     <a download href="/studies/${study.id}.pdf">↓ Research brief (PDF)</a>
     <a download href="/studies/experiments.py">↓ All experiments (.py)</a>
     <p>Run <code>python3 experiments.py Experiments.test_${study.id}</code> with Python 3. No packages or external data required.</p>
   </details>`;
+}
+
+function mobileNavigation() {
+  const links = document.querySelector(".nav-links");
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "menu-toggle";
+  toggle.textContent = "Menu";
+  links.id = "portfolio-links";
+  toggle.setAttribute("aria-controls", links.id);
+  function setOpen(open) {
+    toggle.setAttribute("aria-expanded", String(open));
+    links.classList.toggle("is-open", open);
+  }
+  setOpen(false);
+  links.before(toggle);
+  toggle.addEventListener("click", () => setOpen(!links.classList.contains("is-open")));
+  document.addEventListener("click", event => {
+    if (event.target !== toggle) setOpen(false);
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && links.classList.contains("is-open")) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener("focusin", event => {
+    if (!event.target.closest(".nav-shell")) setOpen(false);
+  });
 }
 
 function organizeProjects() {
@@ -112,12 +143,13 @@ function organizeProjects() {
 // Wait for the Next.js route announcer to mount before changing the hydrated tree.
 function mountStudies() {
   organizeProjects();
+  mobileNavigation();
   document.querySelector("#work").insertAdjacentHTML("afterend", `
     <section class="section" id="case-studies">
       <div class="section-label">02B / INDEPENDENT RESEARCH</div>
       <div class="section-heading">
         <h2>Engineering Research Lab</h2>
-        <p>I explore how real-world data systems fail. Each study pairs a proposed architecture with a small Python prototype. I tested the logic on synthetic data. The full platforms remain unbuilt.</p>
+        <p>Can two reports agree on the total and still be wrong? I use small experiments with synthetic data to test questions like this. The diagrams show proposed systems. The code tests individual decisions.</p>
       </div>
       ${studies.map(renderStudy).join("")}
     </section>`);
