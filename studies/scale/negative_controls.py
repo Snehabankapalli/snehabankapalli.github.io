@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-verifier = Path("verify.py").resolve()
+verifier = Path(__file__).resolve().with_name("verify.py")
 for fault in ["wrong aggregate", "missing trial", "wrong duplicate count", "lost message"]:
     spark = json.loads(Path("spark.json").read_text())
     broker = json.loads(Path("broker.json").read_text())

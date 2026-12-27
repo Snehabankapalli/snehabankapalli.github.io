@@ -1,0 +1,75 @@
+{
+  "run": 52176353068,
+  "samples": [
+    {
+      "units": 100000,
+      "delivered": 110000,
+      "received": 110000,
+      "unique": 100000,
+      "duplicates": 10000,
+      "checkpoint": null,
+      "write_s": 0.16696175499998844,
+      "read_s": 0.1880294900000763
+    },
+    {
+      "units": 100000,
+      "delivered": 110000,
+      "received": 110000,
+      "unique": 100000,
+      "duplicates": 10000,
+      "checkpoint": null,
+      "write_s": 0.17086309100000108,
+      "read_s": 0.1886436390000199
+    },
+    {
+      "units": 100000,
+      "delivered": 110000,
+      "received": 110000,
+      "unique": 100000,
+      "duplicates": 10000,
+      "checkpoint": null,
+      "write_s": 0.1355790300000308,
+      "read_s": 0.18400064100001146
+    },
+    {
+      "units": 1000000,
+      "delivered": 1100000,
+      "received": 1100000,
+      "unique": 1000000,
+      "duplicates": 100000,
+      "checkpoint": null,
+      "write_s": 1.2697704840001052,
+      "read_s": 4.388030751999963
+    },
+    {
+      "units": 1000000,
+      "delivered": 1100000,
+      "received": 1100000,
+      "unique": 1000000,
+      "duplicates": 100000,
+      "checkpoint": null,
+      "write_s": 1.2934162070000639,
+      "read_s": 4.374827298000014
+    },
+    {
+      "units": 1000000,
+      "delivered": 1100000,
+      "received": 1100000,
+      "unique": 1000000,
+      "duplicates": 100000,
+      "checkpoint": null,
+      "write_s": 1.196750460999965,
+      "read_s": 4.3931187360000195
+    },
+    {
+      "units": 100000,
+      "delivered": 110000,
+      "received": 110000,
+      "unique": 100000,
+      "duplicates": 10000,
+      "checkpoint": 55000,
+      "write_s": 0.13595993899991754,
+      "read_s": 0.3687259680000352
+    }
+  ]
+}

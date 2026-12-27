@@ -1,0 +1,1145 @@
+{
+  "run": 52176353068,
+  "samples": [
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.1703516150000155,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.17155445400001668,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.10361580099998946,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.0865795079999998,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.07546739500000399,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.22548534899999595,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.15993861699999457,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.15876623200000495,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.13835944999999583,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.10980972100000486,
+      "result": [
+        110000,
+        100000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.15538861399997472,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.12706986000000597,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.09959414200000083,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.08683772200001272,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.08808014900000671,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.2102856900000063,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.17235238499998218,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.12243364200000428,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.12669148599999858,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.1243074700000193,
+      "result": [
+        25000,
+        1249950000
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.1869059499999821,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.12265294700000595,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.10794396500000403,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.09957570599999599,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.11554364099998793,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.27420824399999333,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.19768009099999517,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.13422202699999275,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.14218667899999105,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.15808292400001278,
+      "result": [
+        90000,
+        10000,
+        12857
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.21155796599998666,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.12053340899998943,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.1148608179999826,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.12138904900001535,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.2316454799999974,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.25085808699998324,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.16797574500000678,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.16142836200000943,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.13386988599998517,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.13387485699999502,
+      "result": [
+        59950000,
+        59950000,
+        2000
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.07117559200000301,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.04306504499999164,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.03663729599998078,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.04094208099999719,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.030742524999993748,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.052686674000000266,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.05432078900000192,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.04233568000000787,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.031679680000024746,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 100000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.038403458000004775,
+      "result": [
+        75010,
+        65012
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.28755995099999154,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.2890134200000034,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.28808632499999476,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.2742336130000069,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.3029232680000007,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.2946021099999996,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.2766699519999918,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.30062298299998247,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.4131161919999897,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "robotics",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.31559464199997933,
+      "result": [
+        1100000,
+        1000000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.27683157100000244,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.2879342720000011,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.2806528940000135,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.2539949570000033,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.2615140629999928,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.36231349900000964,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.32757045899998616,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.3429630389999829,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.3159811740000009,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "safety",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.3498599080000133,
+      "result": [
+        250000,
+        124999500000
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.2999422389999893,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.29946896800001355,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.3198666049999872,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.31304380599999604,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.3532144269999833,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.3454645970000172,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.3351162509999881,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.36200169100001744,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.3850442749999843,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "fleet",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.3668076650000103,
+      "result": [
+        900000,
+        100000,
+        128572
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.41237413900000774,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.3538035530000059,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.3469145249999883,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.3526130950000095,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.34259597500002315,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.4200471519999951,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.375882555000004,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.4910659159999966,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.4218134790000079,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "healthcare",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.39332023400001503,
+      "result": [
+        599500000,
+        599500000,
+        20000
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 0,
+      "seconds": 0.030353967999985798,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 1,
+      "seconds": 0.028914896999992834,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 2,
+      "seconds": 0.035069759000009526,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 3,
+      "seconds": 0.029564080999989528,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 4,
+      "repeat": 4,
+      "seconds": 0.028790936999996575,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 0,
+      "seconds": 0.04665628699999047,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 1,
+      "seconds": 0.030269244000010076,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 2,
+      "seconds": 0.03645389400000454,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 3,
+      "seconds": 0.049800110000006725,
+      "result": [
+        750010,
+        650011
+      ]
+    },
+    {
+      "study": "operations",
+      "rows": 1000000,
+      "partitions": 16,
+      "repeat": 4,
+      "seconds": 0.02957582799999159,
+      "result": [
+        750010,
+        650011
+      ]
+    }
+  ]
+}
