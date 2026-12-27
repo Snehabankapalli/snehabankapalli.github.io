@@ -68,3 +68,6 @@
     transform: translate(-50%, -50%);
   }
 }
+#case-studies h3 { margin-top: 28px; color: var(--primary); }
+#case-studies a { margin-right: 24px; padding-bottom: 16px; }
+#case-studies details[open] { padding-bottom: 32px; }

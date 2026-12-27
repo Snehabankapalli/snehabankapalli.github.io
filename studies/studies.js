@@ -1,91 +1,91 @@
 const studies = [
   {
-    id: "robotics",
-    title: "Real-Time Robotics Data Platform",
-    domain: "Robotics telemetry",
-    context: "When a humanoid robot drops a part, engineers need to line up grip force, joint torque and firmware changes. The robot must keep its safety controls local even when the network fails.",
-    flow: ["Robot buffer", "Kafka events", "Flink windows", "ClickHouse traces"],
-    choices: "Kafka preserves order per robot. Flink groups samples by event time so network jitter does not shift a spike into the wrong window. ClickHouse serves time-range queries for incident review.",
-    scale: "Size ingestion from active robots × samples per second × bytes per sample. Partition by robot ID and add consumers as lag grows. Send camera clips directly to object storage and reference them by capture ID.",
-    quality: "Require a boot ID, sequence number, unit and calibration version. Flag clock drift and sequence gaps on the trace so a missing sample cannot look like zero torque.",
-    recovery: "Buffer unacknowledged samples on disk. After reconnect, replay them at a capped rate. Restore Flink from a checkpoint and deduplicate writes by robot, boot and sequence. Mark gaps if the buffer fills.",
-    trade: "Short windows surface anomalies sooner but miss delayed samples. Show provisional traces immediately and revise them when late events arrive. Keep emergency stops independent of this pipeline."
+    "id": "robotics",
+    "domain": "Robotics telemetry",
+    "title": "Real-Time Robotics Data Platform",
+    "problem": "I wanted to know how many units a robotic station finished before a shift ended. A reconnect can deliver both retries and a late completion, making the dashboard surprisingly hard to trust.",
+    "question": "Can I recover the shift count after a replay? I expected stable completion IDs and production timestamps to outperform a count of messages received before close.",
+    "flow": ["Station events", "Kafka log", "Spark windows", "Shift metrics"],
+    "design": "Arrival time makes shift reports cheap to finalize. I would instead validate schema versions and station clocks, group by production time and revise provisional totals when delayed records arrive.",
+    "method": "I wrote a Python counter for one station. Five synthetic messages include two retries of unit A and a completion from minute 8 delivered at minute 12. I closed the shift at minute 10 and replayed the full input.",
+    "result": "Counting arrivals gave 4. After the late record arrived, distinct completion IDs gave the expected 3 units, even on replay. A correct final total still requires waiting for missing events.",
+    "scale": "I would partition by station, watch consumer lag and bound deduplication state by the retry window. After an outage, I would restore a checkpoint and reconcile older events against an archived log. Robot control stays local.",
+    "next": "First I would simulate clock drift and reused IDs across restarts. Then I would vary the window length and measure correction frequency, memory use and time to a stable shift total."
   },
   {
-    id: "safety",
-    title: "Safety and Compliance Analytics Platform",
-    domain: "Safety and compliance analytics",
-    context: "Site managers need to find overdue corrective actions after inspections. Auditors need to see which evidence and reporting rules supported a decision, even after someone corrects a record.",
-    flow: ["Site reports", "S3 revisions", "dbt on Snowflake", "Site dashboards"],
-    choices: "Keep each source revision in versioned S3 storage with restricted access. Use dbt to join incidents, inspections and actions in Snowflake. Apply site-level row policies and mask personal details in reporting views.",
-    scale: "Load changes by site and ingestion date. Rebuild only affected incident histories, including older cases reopened by a new revision. Isolate dashboard queries from backfills with separate warehouses.",
-    quality: "Check site codes, action owners and due dates. Reject closure without an evidence reference. Reconcile accepted and quarantined counts to each source manifest before publishing.",
-    recovery: "If a site export is incomplete, keep its last verified snapshot visible with a stale-data warning. Reload the corrected batch by source ID and revision, rerun checks and atomically swap the reporting view.",
-    trade: "Scheduled publication gives reviewers a stable record but delays visibility. Route urgent hazards through the site response process. Retain the rule version and approval history for each published report."
+    "id": "safety",
+    "domain": "Safety and compliance analytics",
+    "title": "Safety and Compliance Analytics Platform",
+    "problem": "I wondered whether a worker could disappear from an overdue safety training report just because they completed the same course last year.",
+    "question": "Does joining on worker and course hide renewals? I expected a separate ID for every assignment to preserve an overdue renewal even when a prior completion exists.",
+    "flow": ["Training records", "Revision history", "Assignment facts", "Site reports"],
+    "design": "A latest-completion table is compact but loses the link to each obligation. I would build one dbt fact per assignment, preserve course and site history, and restrict identifiable records to authorized site reviewers.",
+    "method": "I modeled three assignments for two synthetic workers. Only assignment 1 was complete. I compared both joins on day 10, then duplicated the completion and checked the day 8 due-date boundary.",
+    "result": "The worker and course join flagged only assignment 3. Assignment IDs flagged 2 and 3. The missing row was the renewal. Under my rule, an assignment due today becomes overdue tomorrow.",
+    "scale": "I would refresh affected sites incrementally and index assignment IDs. Duplicate IDs, orphan completions or a mismatch with source totals would block publication. I would keep the last verified report visible with its refresh date during replay.",
+    "next": "I would add transfers and revoked completions, then compare incremental runs with a full rebuild. Before using the metric, I would verify local time zones and grace periods with safety reviewers."
   },
   {
-    id: "fleet",
-    title: "Fleet Telemetry and AI Evaluation Platform",
-    domain: "Fleet AI evaluation",
-    context: "Before a model review, engineers need to know whether a candidate misses more pedestrians at night than the baseline. Both models need the same labeled scenes and a clear account of missing coverage.",
-    flow: ["Redacted clips", "Iceberg snapshot", "Ray replay jobs", "MLflow comparison"],
-    choices: "Redact identifying details at the edge and store approved clips in object storage. Pin clip references and label versions in an Iceberg snapshot. Ray distributes offline inference and MLflow records model versions and metrics.",
-    scale: "Shard the manifest by clip duration to balance GPU work. Cache decoded frames for paired runs and cap concurrency against storage bandwidth. Track queued video minutes to plan capacity.",
-    quality: "Verify timestamps and label alignment. Split by trip to prevent training overlap. Compare missed detections per labeled pedestrian at a fixed threshold and display sample counts by lighting and weather.",
-    recovery: "Checkpoint each shard by snapshot, model and evaluator version. Retry missing shards and quarantine unreadable clips. Withhold the paired comparison until both runs cover the same approved manifest.",
-    trade: "Trigger-based sampling saves bandwidth but overrepresents unusual events. Maintain a separate random sample for coverage estimates and report challenge cases separately. Offline replay alone cannot establish road safety."
+    "id": "fleet",
+    "domain": "Fleet AI evaluation",
+    "title": "Fleet Telemetry and AI Evaluation Platform",
+    "problem": "A model can appear to miss fewer pedestrians simply because a difficult scene never made it into the evaluation. I wanted to isolate that effect before comparing models.",
+    "question": "Would an apparent improvement survive a comparison on identical scenes? I expected the difference to disappear if the candidate skipped a scene the baseline missed.",
+    "flow": ["Redacted events", "Scene manifest", "Paired replay", "Coverage report"],
+    "design": "Independent dashboards can publish as soon as each run ends. I would instead pin scene IDs, labels and evaluator versions in a shared manifest and block release decisions when coverage differs.",
+    "method": "I used hand-written hit and miss labels for day, rain and night scenes. I omitted night from the candidate, counted misses separately and repeated the count on shared IDs. No model inference was involved.",
+    "result": "The baseline missed 2 of 3 scenes and the candidate missed 1 of 2. Both missed 1 of the 2 shared scenes. Pairing exposed the coverage gap but tells me nothing about candidate performance at night.",
+    "scale": "I would balance replay shards by clip duration, track queue time and retry missing shards by manifest and model version. Duplicate scene IDs and stale labels would stop the comparison.",
+    "next": "I would add a stratified synthetic manifest and inject missing clips by weather. Then I would compare random and trigger-based samples on a licensed public dataset and report uncertainty by scenario."
   },
   {
-    id: "healthcare",
-    title: "Healthcare Data Warehouse Modernization",
-    domain: "Healthcare data migration",
-    context: "A health plan wants to move claims reporting from Snowflake to Amazon Redshift without losing adjustments made during migration. A reversed claim must disappear from payable totals while its history remains available for audit.",
-    flow: ["Snowflake changes", "Encrypted S3 files", "Redshift staging", "Verified claims views"],
-    choices: "Start a Snowflake change stream at the same snapshot used for the initial export. Persist changes in an ordered batch ledger before unloading Parquet to S3. Use Redshift COPY for staging, then apply inserts, updates and deletes in a transaction with the batch checkpoint.",
-    scale: "Split the historical load by service month and load files in parallel. Drive incremental ETL by change position so corrections to old claims still arrive. Monitor stream retention and throttle backfills if the change backlog grows.",
-    quality: "At a shared cutoff, reconcile claim keys, line counts, row hashes and exact paid amounts by payer and month. Block release on any unexplained difference. Encrypt protected health information with KMS, restrict access by role, mask identifiers and keep patient details out of reconciliation logs.",
-    recovery: "Treat zero data loss as a cutover requirement. Pause source writes, queue incoming changes durably, drain through the final watermark and rerun reconciliation. Switch readers only after sign-off. On mismatch, keep Snowflake active and replay failed batches. Retain Snowflake as the write authority during the rollback window so readers can switch back safely.",
-    trade: "Running both warehouses increases compute cost and a write pause delays updates. In return, reviewers can compare both systems at the same boundary. Rehearse the switch with a late reversal and a failed load before scheduling cutover."
+    "id": "healthcare",
+    "domain": "Healthcare data migration",
+    "title": "Healthcare Data Warehouse Modernization",
+    "problem": "I wanted to see how a claims warehouse migration could pass a financial check while assigning the wrong amounts to individual claims.",
+    "question": "Are row counts and payment totals enough for cutover? I expected a key-level comparison to catch a swap that preserves both totals.",
+    "flow": ["Source snapshot", "Encrypted staging", "Incremental ETL", "Reporting views"],
+    "design": "A single bulk reload simplifies reconciliation but extends downtime. I would pair a snapshot with ordered changes, including deletes, and commit each batch with its checkpoint. I would mask patient identifiers, audit access and test report permissions before redirecting readers.",
+    "method": "I swapped 100 and 200 cents between two of three synthetic claims. I compared totals and individual keys, applied the corrections twice and separately tested a missing key paired with an unexpected one.",
+    "result": "Both copies held 3 claims totaling 350 cents. Two keys differed. After correction and replay, zero keys differed. This checks a reconciliation rule on in-memory records. A lossless migration still needs a cutover rehearsal.",
+    "scale": "I would compare partitions in parallel at a common cutoff. For a zero-data-loss cutover, queue writes durably, drain changes and require exact parity. Keep the source authoritative through rollback and revert readers on any mismatch.",
+    "next": "I would inventory dependent reports and time their refreshes. Then I would interrupt a staged migration during a reversal, recover from the checkpoint and verify every queued write before switching readers."
   },
   {
-    id: "operations",
-    title: "AI-Ready Operational Data Platform",
-    domain: "AWS data infrastructure and ML",
-    context: "Operations teams need a common definition of a late order for daily reporting and delay prediction. A model trained on the final delivery status would learn information unavailable when dispatchers make a decision.",
-    flow: ["Kinesis + S3 batches", "AWS Glue ETL", "Iceberg on S3", "BI + ML datasets"],
-    choices: "Stream order events through Kinesis and land scheduled inventory extracts in S3. Use AWS Glue to normalize both into Iceberg tables. Define order grain, eligible orders and lateness in a dbt semantic layer. Publish versioned feature tables for SageMaker with labels joined only after the prediction window closes.",
-    scale: "Partition streams by order ID and monitor consumer lag. Scale Glue workers separately for batch imports. Partition tables by event day and compact small files so frequent writes do not overwhelm analytical scans.",
-    quality: "Automate schema, uniqueness, freshness and inventory coverage checks with Glue Data Quality. For each training row, require both event time and data availability time to precede prediction. Quarantine violations and alert the dataset owner before promotion.",
-    recovery: "Archive raw events in S3. After a failed job, replay from the last checkpoint and merge by event ID and revision. Keep dashboards and training jobs on the last approved snapshot until checks pass. Record snapshot IDs and feature definitions with each training run.",
-    trade: "Streaming keeps order state current, but inventory arrives in batches. Expose both freshness timestamps and flag stale stock. Reusing governed definitions reduces metric drift while separate publication schedules let training wait for complete labels."
+    "id": "operations",
+    "domain": "Operational data and machine learning",
+    "title": "AI-Ready Operational Data Platform",
+    "problem": "I wanted to predict equipment downtime using maintenance history. A technician can enter a repair hours after it happened, so rebuilding yesterday's features today may reveal information the operator never had.",
+    "question": "Can a timestamp filter leak future knowledge? I expected a second cutoff on when each record became available to exclude backdated entries.",
+    "flow": ["Streams + files", "Spark ETL", "Iceberg tables", "Metrics + features"],
+    "design": "A latest-state join is fast but rewrites history. I would combine streaming signals and batch repair logs in versioned object storage. A dbt semantic layer would define downtime consistently, while training snapshots would record both timestamps and the feature version.",
+    "method": "I built a Python feature counter with four synthetic repair records. At minute 10, I compared filtering on repair time alone with requiring both timestamps before prediction. One repair at minute 6 arrived at minute 12.",
+    "result": "Event time alone counted 3 repairs. Only 2 were available. I also checked that a record arriving exactly at prediction time was excluded. This establishes the cutoff behavior for this fixture, without measuring prediction quality.",
+    "scale": "I would partition streams by asset and compact small files to keep scans efficient. Automated checks on schema, unique IDs and freshness would quarantine bad batches. On failure, I would replay raw events and serve the last verified snapshot.",
+    "next": "First I would test corrected timestamps and delayed batches. Then I would compare offline features with logged online values and measure freshness and scan cost at different compaction intervals."
   }
 ];
 
+const headings = {
+  question: "Question and hypothesis",
+  design: "Design alternatives",
+  method: "Python prototype",
+  result: "Observed on synthetic data",
+  scale: "Scale and recovery",
+  next: "What I would test next"
+};
+
 function renderStudy(study) {
-  const sections = [
-    ["Business context", study.context],
-    ["Architecture", study.flow.join(" → ")],
-    ["Technology choices", study.choices],
-    ["Scalability", study.scale],
-    ["Data quality", study.quality],
-    ["Failure recovery", study.recovery],
-    ["Design trade-offs", study.trade]
-  ];
-  const label = study.domain;
-  const brief = [
-    "# " + study.title,
-    "Sneha Bankapalli · Independent architecture proposal · " + label,
-    "Design exercise only. No employer affiliation, deployment or measured results.",
-    ...sections.map(([heading, body]) => "## " + heading + "\n\n" + body)
-  ].join("\n\n");
-  const url = URL.createObjectURL(new Blob([brief], { type: "text/markdown;charset=utf-8" }));
   return `<details>
-    <summary><span><small>${label} · Proposal</small>${study.title}</span></summary>
-    <p>${study.context}</p>
+    <summary><span><small>${study.domain} · Research</small>${study.title}</span></summary>
+    <p>${study.problem}</p>
+    <h3>Proposed architecture</h3>
     <ol aria-label="Proposed data flow">${study.flow.map(node => `<li>${node}</li>`).join("")}</ol>
-    <dl>${sections.slice(2).map(([heading, body]) =>
-      `<div><dt>${heading}</dt><dd>${body}</dd></div>`).join("")}</dl>
-    <a download="${study.id}-solution-brief.md" href="${url}">↓ Download solution brief (.md)</a>
+    <dl>${Object.entries(headings).map(([key, heading]) =>
+      `<div><dt>${heading}</dt><dd>${study[key]}</dd></div>`).join("")}</dl>
+    <a download href="/studies/${study.id}.pdf">↓ Research brief (PDF)</a>
+    <a download href="/studies/experiments.py">↓ All experiments (.py)</a>
+    <p>Run <code>python3 experiments.py Experiments.test_${study.id}</code> with Python 3. No packages or external data required.</p>
   </details>`;
 }
 
@@ -93,10 +93,10 @@ function renderStudy(study) {
 function mountStudies() {
   document.querySelector("#work").insertAdjacentHTML("afterend", `
     <section class="section" id="case-studies">
-      <div class="section-label">02B / PROPOSED ARCHITECTURES</div>
+      <div class="section-label">02B / INDEPENDENT RESEARCH</div>
       <div class="section-heading">
         <h2>Engineering Case Studies</h2>
-        <p>Five independent system design proposals. Each explores an engineering decision and its trade-offs. These are design exercises with no employer affiliation or reported production results.</p>
+        <p>I explore how real-world data systems fail. Each study pairs a proposed architecture with a small Python prototype. I tested the logic on synthetic data. The full platforms remain unbuilt.</p>
       </div>
       ${studies.map(renderStudy).join("")}
     </section>`);
