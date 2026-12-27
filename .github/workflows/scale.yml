@@ -69,3 +69,9 @@ jobs:
           path: studies/scale
           merge-multiple: true
       - run: python verify.py
+      - run: python negative_controls.py
+      - name: Check the published observations
+        working-directory: studies/evidence
+        run: |
+          python ../scale/verify.py
+          python ../scale/negative_controls.py

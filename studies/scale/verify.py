@@ -59,6 +59,7 @@ for n in sizes:
             trials = groups[name, n, p]
             require(set(trials) == set(range(5)), "missing trial")
             times = list(trials.values())
+            print("SAMPLES", n, name, p, json.dumps(times))
             timing.append([round(1000 * f(times), 2) for f in [min, median, max]])
         print("VERIFIED", n, name, json.dumps([result, timing]))
 print("ALL_CHECKS_PASSED")

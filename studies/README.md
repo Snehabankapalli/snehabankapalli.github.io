@@ -1,6 +1,6 @@
 # Engineering case studies
 
-I use small counterexamples to test assumptions before designing larger systems. The proposed pipelines have no production deployment. These local checks exercise individual rules and provide no latency, throughput or model-quality benchmarks.
+I use small counterexamples to test assumptions before designing larger systems. The proposed pipelines have no production deployment. The Python examples below check individual rules. The [Kafka and Spark benchmark report](benchmarks.md) covers larger synthetic workloads.
 
 ## Reproduce the checks
 
@@ -21,3 +21,5 @@ Edit the JSON array at the top of `studies.js`. Keep the reported observations a
 ## Extended experiment
 
 [Healthcare migration and recovery](healthcare/README.md) adds synthetic change batches, interruption tests and in-memory timing samples. This separate experiment uses Node.js.
+
+[Run the larger experiments locally](scale/README.md)
