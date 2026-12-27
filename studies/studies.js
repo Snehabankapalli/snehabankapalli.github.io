@@ -85,8 +85,9 @@ function renderStudy(study) {
       `<div><dt>${heading}</dt><dd>${study[key]}</dd></div>`).join("")}</dl>
     ${study.id === "healthcare" ? `<p>In a second experiment, I simulated an interrupted batch of claims and checked the recovery against a synthetic source of 100,000 records.</p>
     <a href="https://github.com/Snehabankapalli/snehabankapalli.github.io/tree/main/studies/healthcare">View the recovery tests and in-memory timings ↗</a><br>` : ""}
+    <a href="https://github.com/Snehabankapalli/snehabankapalli.github.io/blob/main/studies/benchmarks.md#${study.id}">Benchmark results and code ↗</a><br>
     <a download href="/studies/${study.id}.pdf">↓ Research brief (PDF)</a>
-    <a download href="/studies/experiments.py">↓ All experiments (.py)</a>
+    <a download href="/studies/experiments.py">↓ Python examples (.py)</a>
     <p>Run <code>python3 experiments.py Experiments.test_${study.id}</code> with Python 3. No packages or external data required.</p>
   </details>`;
 }
@@ -149,7 +150,7 @@ function mountStudies() {
       <div class="section-label">02B / INDEPENDENT RESEARCH</div>
       <div class="section-heading">
         <h2>Engineering Research Lab</h2>
-        <p>Can two reports agree on the total and still be wrong? I use small experiments with synthetic data to test questions like this. The diagrams show proposed systems. The code tests individual decisions.</p>
+        <p>Can two reports agree on the total and still be wrong? I start with small Python examples, then test the same questions on up to a million synthetic rows in Spark. I also tested Kafka replay and consumer recovery. The diagrams show proposed architectures.</p>
       </div>
       ${studies.map(renderStudy).join("")}
     </section>`);

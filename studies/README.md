@@ -21,3 +21,7 @@ Edit the JSON array at the top of `studies.js`. Keep the reported observations a
 ## Extended experiment
 
 [Healthcare migration and recovery](healthcare/README.md) adds synthetic change batches, interruption tests and in-memory timing samples. This separate experiment uses Node.js.
+
+## Larger experiments
+
+[Measured results and verification](benchmarks.md) · [Run Kafka and Spark locally](scale/README.md)

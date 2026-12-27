@@ -1,0 +1,5 @@
+.venv/
+*.plan
+broker.json
+spark.json
+spark-warehouse/

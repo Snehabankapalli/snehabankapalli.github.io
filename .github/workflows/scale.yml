@@ -69,3 +69,4 @@ jobs:
           path: studies/scale
           merge-multiple: true
       - run: python verify.py
+      - run: python negative_controls.py
