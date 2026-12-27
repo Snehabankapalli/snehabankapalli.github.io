@@ -17,3 +17,7 @@ From this directory, run `python3 experiments.py -v` with Python 3.9 or later. E
 ## Maintain the briefs
 
 Edit the JSON array at the top of `studies.js`. Keep the reported observations aligned with the test output. With ReportLab installed, run `python3 build_briefs.py` here to regenerate the PDFs. The site serves them directly. When refreshing the static portfolio export, retain the script and stylesheet links in the homepage head.
+
+## Extended experiment
+
+[Healthcare migration and recovery](healthcare/README.md) adds synthetic change batches, interruption tests and in-memory timing samples. This separate experiment uses Node.js.
