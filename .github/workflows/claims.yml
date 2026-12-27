@@ -1,13 +1,13 @@
-name: Claims migration checks
+name: Research lab checks
 on:
   pull_request:
     paths:
-      - 'studies/healthcare/**'
+      - 'studies/**'
       - '.github/workflows/claims.yml'
   push:
     branches: [main]
     paths:
-      - 'studies/healthcare/**'
+      - 'studies/**'
       - '.github/workflows/claims.yml'
 permissions:
   contents: read
@@ -19,5 +19,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 studies/experiments.py -v
       - run: node --version
       - run: node studies/healthcare/migration.cjs

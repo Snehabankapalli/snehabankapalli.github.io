@@ -91,11 +91,30 @@
 #case-studies summary { font-size: clamp(1.15rem, 2vw, 1.8rem); padding: 20px 0; }
 #case-studies summary::after { font-size: 1.6rem; }
 #case-studies small { margin-bottom: 6px; }
+.menu-toggle { display: none; }
 @media (max-width: 850px) {
-  .nav-shell:has(.lab-link) { grid-template-columns: auto 1fr auto; }
-  .nav-links:has(.lab-link) { display: flex; justify-content: center; }
-  .nav-links a:not(.lab-link) { display: none; }
-  .nav-links .lab-link { padding: 14px 0; font-size: .68rem; letter-spacing: .08em; }
+  .nav-shell:has(.menu-toggle) { grid-template-columns: auto 1fr auto; }
+  .menu-toggle {
+    display: block;
+    justify-self: center;
+    color: var(--primary);
+    padding: 14px;
+    text-transform: uppercase;
+    font-size: .75rem;
+    letter-spacing: .12em;
+  }
+  .nav-shell .nav-links.is-open {
+    display: grid;
+    position: absolute;
+    inset: 100% 0 auto;
+    gap: 0;
+    padding: 8px 5vw;
+    background: var(--background);
+    border-bottom: 1px solid #3a342c;
+    max-height: calc(100dvh - 68px);
+    overflow-y: auto;
+  }
+  .nav-links.is-open a { padding: 16px 0; color: var(--foreground); }
 }
 @media (max-width: 560px) {
   .additional-projects summary { display: grid; grid-template-columns: 1fr auto; }
